@@ -1,4 +1,7 @@
-## © 2026 Oscar Alberto Chávez Bosquez, Betania Hernández Ocaña, José Hernández Torruco, Luis Gerardo Montané Jiménez y Pamela Wister Castañeda. Base de datos registrada con derecho de autor No. 03-2026-083113583400-01. Disponible bajo licencia CC BY 4.0.
+# © 2026 Oscar Alberto Chávez Bosquez, Betania Hernández Ocaña, José Hernández Torruco, Luis Gerardo Montané Jiménez y Pamela Wister Castañeda. 
+
+* **Base de datos (`ULT_ACT_CUEST.csv`, `ULT_ACT_CUEST.xlsx`):** Registrada ante INDAUTOR (No. 03-2026-083113583400-01) y disponible bajo licencia **CC BY 4.0**.
+* **Código fuente (`TRATADO ENCUESTAS.R`):** Disponible bajo licencia **MIT** (ver archivo `LICENSE`).
 
 ## Descripción del conjunto de datos
 
