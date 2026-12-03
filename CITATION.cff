@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Si utilizas esta base de datos o los scripts de R en tu investigación, por favor cítalos utilizando los siguientes metadatos."
+title: "r-data-preprocessing: Scripts de R y base de datos del proyecto de salud visual DACyTI-UJAT"
+version: 1.0.0
+date-released: 2026-08-31
+url: "https://github.com"
+repository-code: "https://github.com"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - salud visual
+  - fatiga ocular digital
+  - minería de datos
+  - R
+  - UJAT
+  - DACyTI
+authors:
+  - family-names: "Chávez Bosquez"
+    given-names: "Oscar Alberto"
+    affiliation: "Universidad Juárez Autónoma de Tabasco"
+  - family-names: "Hernández Ocaña"
+    given-names: "Betania"
+    affiliation: "Universidad Juárez Autónoma de Tabasco"
+  - family-names: "Hernández Torruco"
+    given-names: "José"
+    affiliation: "Universidad Juárez Autónoma de Tabasco"
+  - family-names: "Montané Jiménez"
+    given-names: "Luis Gerardo"
+    affiliation: "Universidad Juárez Autónoma de Tabasco"
+  - family-names: "Wister Castañeda"
+    given-names: "Pamela"
+    affiliation: "Universidad Juárez Autónoma de Tabasco"
+identifiers:
+  - type: other
+    value: "INDAUTOR No. 03-2026-083113583400-01"
+    description: "Registro Público del Derecho de Autor (México)"
