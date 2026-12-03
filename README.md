@@ -1,4 +1,4 @@
-## 	⁠©️ 2026 Pamela Wister Castañeda. Base de datos registrada con derecho de autor No. 03-2026-083113583400-01. Disponible bajo licencia CC BY 4.0.
+## © 2026 Oscar Alberto Chávez Bosquez, Betania Hernández Ocaña, José Hernández Torruco, Luis Gerardo Montané Jiménez y Pamela Wister Castañeda. Base de datos registrada con derecho de autor No. 03-2026-083113583400-01. Disponible bajo licencia CC BY 4.0.
 
 ## Descripción del conjunto de datos
 
